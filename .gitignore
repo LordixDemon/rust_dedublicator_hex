@@ -1,0 +1,18 @@
+# Rust build artifacts
+/target/
+
+# Data, outputs, and logs (multi-GB / TB files)
+*.txt
+*.bin
+*.dat
+*.csv
+*.out
+*.log
+
+# OS and IDE files
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
